@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/geniusdapeng-collab/WorkLoom-video-edit",
+  "commit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "tree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "engineRoot": "engines/video-edit",
+  "sourceFileCount": 3650,
+  "distribution": "public-source",
+  "snapshot": "upstreams/workloom-video-edit.snapshot.json",
+  "snapshotSha256": "70aba49632802d3e3c656f529b2ed8e698b7f6cfb41a7f3f7985c0c039ada7ac",
+  "capabilityCatalog": "engines/video-edit/pengmanager-capabilities.json"
+}
