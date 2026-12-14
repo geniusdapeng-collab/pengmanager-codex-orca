@@ -6,6 +6,6 @@
   "sourceFileCount": 3650,
   "distribution": "public-source",
   "snapshot": "upstreams/workloom-video-edit.snapshot.json",
-  "snapshotSha256": "b6383ad753fc1c50ae26907a46dc4bc40f4758195ccf90b53cd03ceea3c21253",
+  "snapshotSha256": "4158f4247a517511b168f794c8d50f41dcec49d2481610caed4a37059bb86a0e",
   "capabilityCatalog": "engines/video-edit/pengmanager-capabilities.json"
 }
